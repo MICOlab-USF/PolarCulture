@@ -23,8 +23,8 @@ Import Data
 ```{r data}
 fluor<- as.data.frame(read_sheet("https://docs.google.com/spreadsheets/d/1izGd5b0wMa7RvqPImnQonxQOm8uxxLd6UwEb1lJM8XE/edit?usp=sharing"))
 ```
-
-```{r}
+Plot Data
+```{r plot}
 pal_C <- c("#EF476F", "#118AB2", "#06D6A0", "#FFB703", "#073B4C", "#8338EC")
 
 fluor %>% ggplot(aes(x=Day, y = RFU, color= Strain)) + geom_point() +facet_grid(Round~Strain, scales = "free_y") +
