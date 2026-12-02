@@ -31,4 +31,4 @@ fluor %>% ggplot(aes(x=Day, y = RFU, color= Strain)) + geom_point() +facet_grid(
   theme_bw() + scale_color_manual(values = pal_C)
 ```
 
-
+Take good care of these cultures, Casey!
